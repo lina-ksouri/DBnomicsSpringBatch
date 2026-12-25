@@ -35,3 +35,8 @@ build/
 
 # APM dependencies
 apm_modules/
+
+# AI #
+.agents/
+.copilot-gui/
+.github/
