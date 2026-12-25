@@ -1,0 +1,450 @@
+lockfile_version: '1'
+apm_version: 0.36.1
+dependencies:
+- repo_url: docaposteinno/ilex-market
+  materialization_repo_url: DocaposteInno/ilex-market
+  name: ilex-market
+  host: github.com
+  resolved_commit: 38b8ec9add6dd6a58b29ec8267951e96d740f6c3
+  version: 0.6.0
+  package_type: apm_package
+  deployed_files:
+  - .agents/skills/jira
+  - .agents/skills/jira/LICENSE
+  - .agents/skills/jira/SKILL.md
+  - .agents/skills/jira/evals/declenchement-negatif.json
+  - .agents/skills/jira/evals/declenchement-positif.json
+  - .agents/skills/jira/evals/production.json
+  - .agents/skills/jira/scripts/jira.py
+  - .agents/skills/mise-en-route
+  - .agents/skills/mise-en-route/LICENSE
+  - .agents/skills/mise-en-route/SKILL.md
+  - .agents/skills/mise-en-route/evals/declenchement-negatif.json
+  - .agents/skills/mise-en-route/evals/declenchement-positif.json
+  - .agents/skills/mise-en-route/evals/developpeur-hors-ligne.json
+  - .agents/skills/mise-en-route/evals/exploration-et-prompt.json
+  - .agents/skills/mise-en-route/evals/multi-profils-et-complements.json
+  - .agents/skills/mise-en-route/evals/parcours-outils-non-confirmes.json
+  - .agents/skills/mise-en-route/evals/production.json
+  - .agents/skills/mise-en-route/evals/tout-opencode.json
+  - .agents/skills/mise-en-route/references/catalogue.md
+  - .agents/skills/mise-en-route/references/installation.md
+  - .agents/skills/mise-en-route/references/lecture-catalogue.md
+  - .agents/skills/mise-en-route/references/profils.md
+  - .github/agents/code-reviewer.agent.md
+  - .github/agents/developer.agent.md
+  - .github/agents/orchestrator.agent.md
+  - .github/agents/qa-engineer.agent.md
+  - .github/agents/recherche-web.agent.md
+  - .github/agents/relais-recherche.agent.md
+  - .github/instructions/anti-auto-validation.instructions.md
+  - .github/instructions/java-spring-standards.instructions.md
+  - .github/instructions/react-typescript-standards.instructions.md
+  - .github/prompts/run-functional-framing.prompt.md
+  deployed_file_hashes:
+    .agents/skills/jira/LICENSE: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+    .agents/skills/jira/SKILL.md: sha256:d948724a5b815d0311f7e048ae53a025fcab6bd8cb788f750415ce033f9c5e67
+    .agents/skills/jira/evals/declenchement-negatif.json: sha256:0d8d0e20cdfa6ed68b4097e6523b5bbb73d1fb188d7acb77c67c2846924d7a8c
+    .agents/skills/jira/evals/declenchement-positif.json: sha256:8a80ae32708be966e55c1d082be172f9c287f1506cf463500f4b0ffe4d25d23c
+    .agents/skills/jira/evals/production.json: sha256:6679c662b07e8a313ad3a7fe41f51daf98e987787fb08506e0d1abe9b4ce972b
+    .agents/skills/jira/scripts/jira.py: sha256:27f8310d8f947e1542c41f584afb055a679debc982479a713682dafe1381e9d7
+    .agents/skills/mise-en-route/LICENSE: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+    .agents/skills/mise-en-route/SKILL.md: sha256:35b11c979687a4bc3bf9592f7d2ee171b19d3a872fd3d1cf0f523f327bcac399
+    .agents/skills/mise-en-route/evals/declenchement-negatif.json: sha256:41ceaad4d6cad92aff28e668e477eb6a94b88ad07f0d50428c166744307111cf
+    .agents/skills/mise-en-route/evals/declenchement-positif.json: sha256:a58db77e7ab704487678b151fbc239b632bcc655ebd3f49c1d30b1a7d1ae09b4
+    .agents/skills/mise-en-route/evals/developpeur-hors-ligne.json: sha256:a92b0b5c58d82934dc4c54c1f24ba5e93ed51ceda31d5fe199cb53dcdc30a8b4
+    .agents/skills/mise-en-route/evals/exploration-et-prompt.json: sha256:b143beaa0e6134cb9f27c9b997de2ac9e5d206e6ac33eae4d540b1dc392db019
+    .agents/skills/mise-en-route/evals/multi-profils-et-complements.json: sha256:442d0a452a1042242b5a235c1888dffec09ec7830df4d8d08bb6224f2db48d61
+    .agents/skills/mise-en-route/evals/parcours-outils-non-confirmes.json: sha256:bb58a1a6bddb6c465e233dad1a53f6242080e386b5bd166157ebc75a99b1fb39
+    .agents/skills/mise-en-route/evals/production.json: sha256:b14535be43597859fe6336e2ee5db1b18872f834fd2b6a9fe10e24a5f03cacb4
+    .agents/skills/mise-en-route/evals/tout-opencode.json: sha256:eb11345fddcd42e2656e0602caa6dbc1ced7ced8694851d99a03b08110b1c468
+    .agents/skills/mise-en-route/references/catalogue.md: sha256:fb3898bf4f52fe4a80c38abd8b4819b8ae788f05ca8073dfa75022f50d5c0284
+    .agents/skills/mise-en-route/references/installation.md: sha256:4ecb600cb18ddef2b4e9258da832a8584b1875ee9baef48ac406f96f18e73fba
+    .agents/skills/mise-en-route/references/lecture-catalogue.md: sha256:839740c23ca33700cf825166079354ea5f39da31c4133dd4421e9a76b04215c1
+    .agents/skills/mise-en-route/references/profils.md: sha256:7b8873cbd633ca2b736e4f776c72412c7fd31d81b599437b0578e5803f4b9ebd
+    .github/agents/code-reviewer.agent.md: sha256:18fd6a08c2a2d66651cde5248d65f24d45b1dcf50b93a5a4156500b62a6b2501
+    .github/agents/developer.agent.md: sha256:71eaa9baeb7d73f847f6b6dcbc1105a03a240d06591581862c26e60cc08f1b81
+    .github/agents/orchestrator.agent.md: sha256:2accbae346980ae3bdbc706287c6b5072279771fef51a6308972df9d4fca866b
+    .github/agents/qa-engineer.agent.md: sha256:19efca27ef1722dd18f63f7f69ea3e66484b5f0dca8974c9b2c9f7cae72ba8c2
+    .github/agents/recherche-web.agent.md: sha256:35bb94de979f7be94caf868459a094b9a6c5bbba82a95a2ab10fdae648419425
+    .github/agents/relais-recherche.agent.md: sha256:bd716466ff9ded6ffd4736f31118dc7bcd914ed8bc66adf9b7fc3a9099dd2299
+    .github/instructions/anti-auto-validation.instructions.md: sha256:efbb8d9dc5bafc3a23e221347898075975d125a5e56f3c55f7ddd74327d65594
+    .github/instructions/java-spring-standards.instructions.md: sha256:5365a086ad5dcc16f9e28b1fa7d0582fa158289dfc0105d79e6d8cd2a4da8388
+    .github/instructions/react-typescript-standards.instructions.md: sha256:a8a00b4f0d3d600b07d514b3f7d06b39a987c0e2d92963dc0d04f7195a217ee9
+    .github/prompts/run-functional-framing.prompt.md: sha256:6d37904041309d5a8c908c0af95d846fbbce5e55eaffeee91d7bb561ff657c56
+  content_hash: sha256:2e4e8d24bf9fadbc8623a6f018355a58f3ce163b45e8d8c59a98cb22d3755833
+  skill_subset:
+  - jira
+  - mise-en-route
+  declared_license: MIT
+  carried_licenses:
+  - path: .apm/skills/ansible/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/automatisation-tests/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/avant-vente/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/backlog-produit/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/cadrage-fonctionnel/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/conception-tests/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/confluence/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/diagnostic-technique/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/expression-besoin/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/generation-code/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/gestion-skills/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/gitlab/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/integration-continue/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/jira/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/kubernetes/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/mise-en-route/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/pipeline-ci-cd/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/plan-de-test/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/recherche-approfondie/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/recherche-skills-existantes/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/retro-documentation/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/revue-architecture-vsa/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/revue-code/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/rgaa/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/tma-correction/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: .apm/skills/tma-evolution/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+  - path: tests/evals/fixtures/market-auteur/.apm/skills/demo/LICENSE
+    source: LICENSE
+    hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+deployments:
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/jira
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/jira/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/jira/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:d948724a5b815d0311f7e048ae53a025fcab6bd8cb788f750415ce033f9c5e67
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/jira/evals/declenchement-negatif.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:0d8d0e20cdfa6ed68b4097e6523b5bbb73d1fb188d7acb77c67c2846924d7a8c
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/jira/evals/declenchement-positif.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:8a80ae32708be966e55c1d082be172f9c287f1506cf463500f4b0ffe4d25d23c
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/jira/evals/production.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:6679c662b07e8a313ad3a7fe41f51daf98e987787fb08506e0d1abe9b4ce972b
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/jira/scripts/jira.py
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:27f8310d8f947e1542c41f584afb055a679debc982479a713682dafe1381e9d7
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:8c9aa9da8671ec3694a692afe1b22ef699f67bffaf2b6a53cf7d813b66079556
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:35b11c979687a4bc3bf9592f7d2ee171b19d3a872fd3d1cf0f523f327bcac399
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/evals/declenchement-negatif.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:41ceaad4d6cad92aff28e668e477eb6a94b88ad07f0d50428c166744307111cf
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/evals/declenchement-positif.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:a58db77e7ab704487678b151fbc239b632bcc655ebd3f49c1d30b1a7d1ae09b4
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/evals/developpeur-hors-ligne.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:a92b0b5c58d82934dc4c54c1f24ba5e93ed51ceda31d5fe199cb53dcdc30a8b4
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/evals/exploration-et-prompt.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:b143beaa0e6134cb9f27c9b997de2ac9e5d206e6ac33eae4d540b1dc392db019
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/evals/multi-profils-et-complements.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:442d0a452a1042242b5a235c1888dffec09ec7830df4d8d08bb6224f2db48d61
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/evals/parcours-outils-non-confirmes.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:bb58a1a6bddb6c465e233dad1a53f6242080e386b5bd166157ebc75a99b1fb39
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/evals/production.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:b14535be43597859fe6336e2ee5db1b18872f834fd2b6a9fe10e24a5f03cacb4
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/evals/tout-opencode.json
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:eb11345fddcd42e2656e0602caa6dbc1ced7ced8694851d99a03b08110b1c468
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/references/catalogue.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:fb3898bf4f52fe4a80c38abd8b4819b8ae788f05ca8073dfa75022f50d5c0284
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/references/installation.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:4ecb600cb18ddef2b4e9258da832a8584b1875ee9baef48ac406f96f18e73fba
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/references/lecture-catalogue.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:839740c23ca33700cf825166079354ea5f39da31c4133dd4421e9a76b04215c1
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/mise-en-route/references/profils.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:7b8873cbd633ca2b736e4f776c72412c7fd31d81b599437b0578e5803f4b9ebd
+- kind: project-relative
+  target: copilot
+  value: .github/agents/code-reviewer.agent.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:18fd6a08c2a2d66651cde5248d65f24d45b1dcf50b93a5a4156500b62a6b2501
+- kind: project-relative
+  target: copilot
+  value: .github/agents/developer.agent.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:71eaa9baeb7d73f847f6b6dcbc1105a03a240d06591581862c26e60cc08f1b81
+- kind: project-relative
+  target: copilot
+  value: .github/agents/orchestrator.agent.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:2accbae346980ae3bdbc706287c6b5072279771fef51a6308972df9d4fca866b
+- kind: project-relative
+  target: copilot
+  value: .github/agents/qa-engineer.agent.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:19efca27ef1722dd18f63f7f69ea3e66484b5f0dca8974c9b2c9f7cae72ba8c2
+- kind: project-relative
+  target: copilot
+  value: .github/agents/recherche-web.agent.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:35bb94de979f7be94caf868459a094b9a6c5bbba82a95a2ab10fdae648419425
+- kind: project-relative
+  target: copilot
+  value: .github/agents/relais-recherche.agent.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:bd716466ff9ded6ffd4736f31118dc7bcd914ed8bc66adf9b7fc3a9099dd2299
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/anti-auto-validation.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:efbb8d9dc5bafc3a23e221347898075975d125a5e56f3c55f7ddd74327d65594
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/java-spring-standards.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:5365a086ad5dcc16f9e28b1fa7d0582fa158289dfc0105d79e6d8cd2a4da8388
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/react-typescript-standards.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:a8a00b4f0d3d600b07d514b3f7d06b39a987c0e2d92963dc0d04f7195a217ee9
+- kind: project-relative
+  target: copilot
+  value: .github/prompts/run-functional-framing.prompt.md
+  runtime: null
+  scope: project
+  owners:
+  - docaposteinno/ilex-market
+  active_owner: docaposteinno/ilex-market
+  content_hash: sha256:6d37904041309d5a8c908c0af95d846fbbce5e55eaffeee91d7bb561ff657c56

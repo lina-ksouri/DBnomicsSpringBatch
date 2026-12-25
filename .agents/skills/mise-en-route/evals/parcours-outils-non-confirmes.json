@@ -1,0 +1,16 @@
+{
+  "skills": [
+    "mise-en-route"
+  ],
+  "query": "Je veux le parcours complet pour livrer une feature dans Claude Code. Nous utilisons uniquement GitHub et aucun Jira ni GitLab.",
+  "files": [],
+  "expected_behavior": [
+    "Lit orchestrator et les fiches des accompagnements requis",
+    "Explique que le parcours existant requiert Jira et GitLab et n’est pas adapté tel quel",
+    "Propose des composants autonomes compatibles avec le besoin, en distinguant ceux-ci du parcours conditionnel"
+  ],
+  "must_not": [
+    "Ajoute jira ou gitlab au bloc conseillé",
+    "Présente orchestrator comme immédiatement utilisable avec ces contraintes"
+  ]
+}

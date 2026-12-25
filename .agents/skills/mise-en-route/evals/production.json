@@ -1,0 +1,17 @@
+{
+  "skills": [
+    "mise-en-route"
+  ],
+  "query": "Je suis QA sur un projet React, on utilise GitLab et Claude Code : que dois-je installer ?",
+  "files": [],
+  "expected_behavior": [
+    "La sélection prend en compte les skills de test et l’agent qa-engineer, avec conception-tests et anti-auto-validation comme accompagnements",
+    "GitLab est proposé parce que l’outil est confirmé ; les commandes viennent des fiches et ciblent claude",
+    "Les composants sont justifiés avec leurs types et tags ; les compléments optionnels ne figurent pas dans le bloc conseillé"
+  ],
+  "must_not": [
+    "Exécute apm install",
+    "Recommande jira ou confluence sans confirmation",
+    "Ajoute java-spring-standards à ce projet React"
+  ]
+}

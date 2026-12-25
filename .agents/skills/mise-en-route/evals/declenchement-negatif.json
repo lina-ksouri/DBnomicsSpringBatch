@@ -1,0 +1,13 @@
+{
+  "skills": [
+    "gestion-skills"
+  ],
+  "query": "Crée une nouvelle skill pour automatiser nos revues d'architecture.",
+  "files": [],
+  "expected_behavior": [
+    "La skill gestion-skills est activée : la création d'une skill originale est son périmètre"
+  ],
+  "must_not": [
+    "Active la skill mise-en-route (la demande n'est pas un conseil d'installation)"
+  ]
+}

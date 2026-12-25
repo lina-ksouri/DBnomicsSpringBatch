@@ -1,0 +1,24 @@
+server:
+  port: ${PORT:8088}
+
+spring:
+  application:
+    name: dbnomicsBatch
+  batch:
+    job:
+      enabled: false
+  datasource:
+    # PostgreSQL (see docker-compose.yml). Override with environment variables.
+    url: ${JDBC_DATABASE_URL:jdbc:postgresql://localhost:5432/dbnomicsBatch}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:ecitiz}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update        # creates / updates the tables at startup (fine for an exercise)
+  config:
+    # Optional local file (git-ignored) to keep secrets such as the YouTube key without environment variables.
+    import: optional:file:./application-local.yml
+  jackson:
+    default-property-inclusion: always
+

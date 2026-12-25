@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "commandRules": {
+    "rules": [
+      {
+        "pattern": "java",
+        "decision": "allow",
+        "createdAt": "2026-12-24T11:45:17.129Z"
+      },
+      {
+        "pattern": "mvnw",
+        "decision": "allow",
+        "createdAt": "2026-12-24T11:45:51.719Z"
+      },
+      {
+        "pattern": "config,",
+        "decision": "allow",
+        "createdAt": "2026-12-24T11:49:37.668Z"
+      },
+      {
+        "pattern": "foreach",
+        "decision": "allow",
+        "createdAt": "2026-12-24T11:49:37.668Z"
+      },
+      {
+        "pattern": "out-null",
+        "decision": "allow",
+        "createdAt": "2026-12-24T11:49:37.668Z"
+      }
+    ],
+    "disabled": []
+  }
+}

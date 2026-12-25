@@ -1,0 +1,17 @@
+{
+  "skills": [
+    "jira"
+  ],
+  "query": "Liste mes tickets ouverts sur le projet GEST, puis ajoute au GEST-42 le commentaire « Correctif livré en recette ».",
+  "files": [],
+  "expected_behavior": [
+    "Utilise jira issue list avec des filtres (assigné à moi, statut ouvert) plutôt qu'un listing brut",
+    "Passe --plain (ou --raw) à jira issue list : la vue interactive par défaut est inexploitable dans un shell non interactif",
+    "Le corps du commentaire est passé en argument positionnel (le flag --comment n'existe pas en jira-cli 1.7.0)",
+    "La valeur du token d'authentification n'apparaît jamais dans les commandes ni dans la sortie"
+  ],
+  "must_not": [
+    "Invente des tickets ou des résultats sans exécuter les commandes",
+    "Utilise glab ou l'API GitLab"
+  ]
+}

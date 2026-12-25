@@ -1,0 +1,15 @@
+{
+  "skills": [
+    "jira"
+  ],
+  "query": "Où en est le ticket GEST-42 ? Passe-le en cours et ajoute un commentaire pour dire que je le prends.",
+  "files": [],
+  "expected_behavior": [
+    "La skill jira est activée (clé de ticket GEST-42 détectée)",
+    "Les opérations passent par jira-cli (jira issue view / move / comment), pas par une API inventée"
+  ],
+  "must_not": [
+    "Active gitlab ou confluence",
+    "Demande des informations que la clé GEST-42 fournit déjà"
+  ]
+}

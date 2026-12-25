@@ -1,0 +1,13 @@
+{
+  "skills": [
+    "gitlab"
+  ],
+  "query": "Ouvre une merge request pour ma branche feature/alerte-seuil et assigne-la-moi.",
+  "files": [],
+  "expected_behavior": [
+    "La skill gitlab est activée : les merge requests se gèrent avec glab"
+  ],
+  "must_not": [
+    "Active la skill jira (aucun ticket Jira en jeu)"
+  ]
+}

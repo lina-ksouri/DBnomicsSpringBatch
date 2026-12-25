@@ -1,0 +1,12 @@
+name: dbnomicsBatch
+version: 0.1.0
+# Manifeste APM — ajoutez ou retirez des modules depuis le Studio (Catalogue).
+targets:
+  - copilot
+dependencies:
+  apm:
+    - git: https://github.com/DocaposteInno/ilex-market
+      skills:
+        - mise-en-route
+        - jira
+  mcp: []
